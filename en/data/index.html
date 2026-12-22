@@ -29,7 +29,7 @@
             "name": "Balkan supermarket price data and grocery price API",
             "description": "Commercial access to daily and historical supermarket price data across 11 Balkan and Southeast European markets, with a chart showing coverage by country.",
             "inLanguage": "en",
-            "dateModified": "2026-11-19",
+            "dateModified": "2026-12-22",
             "mainEntity": { "@id": "https://krahaso.app/en/data/#dataset" }
           },
           {
@@ -42,7 +42,11 @@
             "spatialCoverage": { "@type": "Place", "name": "Balkans" },
             "keywords": ["Balkan supermarket price data", "grocery price data API", "historical grocery prices", "retail price benchmarking"],
             "variableMeasured": ["Observed retail price", "Observation date", "Market", "Retailer"],
-            "isAccessibleForFree": false
+            "isAccessibleForFree": false,
+            "offers": [
+              { "@type": "Offer", "name": "One country", "url": "https://krahaso.app/en/data/#prices", "price": "150", "priceCurrency": "EUR", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "150", "priceCurrency": "EUR", "unitText": "month" } },
+              { "@type": "Offer", "name": "All 11 countries", "url": "https://krahaso.app/en/data/#prices", "price": "500", "priceCurrency": "EUR", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "500", "priceCurrency": "EUR", "unitText": "month" } }
+            ]
           },
           {
             "@type": "BreadcrumbList",
@@ -63,6 +67,7 @@
         <a class="data-brand" href="/"><img src="/favicon.png" alt="" width="36" height="36"> Krahaso</a>
         <div class="data-nav-links">
           <a href="#market-preview">Data preview</a>
+          <a href="#prices">Prices</a>
           <a href="#api-access">API access</a>
         </div>
       </nav>
@@ -77,7 +82,7 @@
             <p class="data-intro">Benchmark supermarket prices, track promotions and see how your brand is priced across <strong>11 Balkan and Southeast European markets.</strong></p>
             <p class="data-api-note">License daily and historical prices through the Krahaso API.</p>
             <div class="data-actions">
-              <a class="data-button" href="mailto:partneret@krahaso.app?subject=Krahaso%20Data%20licence%20quote&amp;body=Organisation%3A%0AMarkets%20and%20categories%3A%0ADate%20range%3A%0AHow%20you%20plan%20to%20use%20the%20data%3A">Request a licence quote <span aria-hidden="true">&#8594;</span></a>
+              <a class="data-button" href="#prices">From €150 a month <span aria-hidden="true">↓</span></a>
               <a class="data-button data-button-ghost" href="#api-access">Explore API access <span aria-hidden="true">↓</span></a>
             </div>
           </div>
@@ -119,6 +124,31 @@
             <p id="data-scale-note">Measured 11–17 November 2026. Daily figures are seven-day averages. Processed records include repeat entries. Observations count each product once per retailer per day. Active retailers are counted per market.</p>
           </div>
         </div>
+      </section>
+
+      <section id="prices" class="data-section data-shell" aria-labelledby="prices-title">
+        <h2 id="prices-title" data-reveal>Prices</h2>
+        <div class="data-use-grid data-plans">
+          <article data-reveal>
+            <h3>One country</h3>
+            <p class="data-plan-price"><strong>€150</strong> a month</p>
+            <p>Any one of the 11 markets.</p>
+            <a class="data-button" href="mailto:partneret@krahaso.app?subject=Order%3A%20Krahaso%20price%20files%2C%20one%20country&amp;body=Country%3A%0ACompany%3A%0ADetails%20for%20the%20invoice%3A%0AEmail%20for%20the%20files%3A">Order one country</a>
+          </article>
+          <article data-reveal>
+            <h3>All 11 countries</h3>
+            <p class="data-plan-price"><strong>€500</strong> a month</p>
+            <p>Every market, in files with the same columns.</p>
+            <a class="data-button" href="mailto:partneret@krahaso.app?subject=Order%3A%20Krahaso%20price%20files%2C%20all%2011%20countries&amp;body=Company%3A%0ADetails%20for%20the%20invoice%3A%0AEmail%20for%20the%20files%3A">Order all 11</a>
+          </article>
+        </div>
+        <ul class="data-plan-items" data-reveal>
+          <li>A new file every day, at a private address with your own key, so your systems can collect it</li>
+          <li>The shop, product, brand, pack size and category, the regular price, the offer price and the date</li>
+          <li>The barcode, wherever the shop gives one</li>
+          <li>Food, soft drinks, household and hygiene products. No alcohol, tobacco or pork.</li>
+        </ul>
+        <p class="data-plan-note" data-reveal>Order by email. The invoice comes by email too, and the files start once the payment arrives. For prices from before your order, or something made for you: <a href="mailto:partneret@krahaso.app?subject=Krahaso%20Data%20licence%20quote&amp;body=Organisation%3A%0AMarkets%20and%20categories%3A%0ADate%20range%3A%0AHow%20you%20plan%20to%20use%20the%20data%3A">Request a licence quote</a></p>
       </section>
 
       <section class="data-section data-shell" aria-labelledby="uses-title">

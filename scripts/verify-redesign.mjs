@@ -315,6 +315,11 @@ test('describes licensed API access and shows a limited preview without linking 
   const [licensedData] = datasets;
   assert.equal(licensedData['@id'], 'https://krahaso.app/en/data/#dataset');
   assert.equal(licensedData.isAccessibleForFree, false);
+  assert.deepEqual(licensedData.offers.map((offer) => [offer.name, offer.price, offer.priceSpecification.unitText]), [['One country', '150', 'month'], ['All 11 countries', '500', 'month']]);
+  assert.match(html, /<strong>€150<\/strong> a month/);
+  assert.match(html, /<strong>€500<\/strong> a month/);
+  assert.equal((html.match(/mailto:partneret@krahaso\.app\?subject=Order%3A/g) ?? []).length, 2);
+  assert.match(discovery, /150 EUR a month for one country, 500 EUR a month for all 11/);
   assert.equal(licensedData.spatialCoverage.name, 'Balkans');
   assert.equal(licensedData.distribution, undefined);
   assert.doesNotMatch(html + discovery + dataScript, /stats\.krahaso\.app\/(?:pub\/|balkan\b)|basket-index\.(?:csv|json)|\bfetch\s*\(/);

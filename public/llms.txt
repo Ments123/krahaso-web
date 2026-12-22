@@ -19,4 +19,5 @@
 - [Market coverage preview](https://krahaso.app/en/data/#market-preview) shows seven-day average daily price observations for all 11 countries, rounded to the nearest thousand.
 - [Grocery basket preview](https://krahaso.app/en/data/#basket-index) shows selected weekly observations for Albania, Bosnia and Herzegovina, Kosovo, Montenegro and North Macedonia. Enquire about licensing daily history, product-level prices and API access.
 - [Institutional portal](https://stats.krahaso.app/login): portal prepared for the Kosovo Agency of Statistics, with partner sign-in.
+- [Prices](https://krahaso.app/en/data/#prices): 150 EUR a month for one country, 500 EUR a month for all 11, as a new file every day. Order by email.
 - Commercial enquiries: partneret@krahaso.app.
