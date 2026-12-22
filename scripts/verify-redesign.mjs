@@ -318,3 +318,32 @@ test('describes licensed API access and shows a limited preview without linking 
   assert.equal(licensedData.distribution, undefined);
   assert.doesNotMatch(html + discovery + dataScript, /stats\.krahaso\.app\/(?:pub\/|balkan\b)|basket-index\.(?:csv|json)|\bfetch\s*\(/);
 });
+
+test('the ad pages promise the same in both languages, name no supermarket and count views, never people', async () => {
+  const [sq, en, sitemap, config] = await Promise.all([
+    read('reklamo/index.html'),
+    read('en/ads/index.html'),
+    read('public/sitemap.xml'),
+    read('vite.config.ts'),
+  ]);
+  const videos = (html) => [...html.matchAll(/tiktok\.com\/@[\w.]+\/video\/(\d+)/g)].map((match) => match[1]);
+  assert.equal(videos(sq).length, 6);
+  assert.deepEqual(videos(sq), videos(en));
+  assert.ok(sq.includes('<html lang="sq">') && en.includes('<html lang="en">'));
+  assert.ok(sq.includes('hreflang="en" href="https://krahaso.app/en/ads/"') && en.includes('hreflang="sq" href="https://krahaso.app/reklamo/"'));
+  for (const [html, price, views] of [[sq, '150 €', '10 mijë shikime'], [en, '€150', '10,000 views']]) {
+    assert.equal((html.match(/<h1>/g) ?? []).length, 1);
+    assert.ok(html.includes(price) && html.includes(views));
+    assert.match(html, /mailto:partneret@krahaso\.app\?subject=/);
+    assert.doesNotMatch(html, /viva|interex|meridian|maxi\b|spar\b|conad|big market|kipper|vero\b|ramstore|reptil/i);
+    assert.doesNotMatch(html, /\bfalas\b|\bfree\b|tel:|shoppers|blerës|përdorues|\busers\b/i);
+    const [, source] = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+    const [service] = JSON.parse(source)['@graph'];
+    assert.equal(service.offers.price, '150');
+    assert.equal(service.offers.priceCurrency, 'EUR');
+  }
+  for (const path of ['reklamo', 'en/ads']) {
+    assert.ok(sitemap.includes(`<loc>https://krahaso.app/${path}/</loc>`));
+    assert.ok(config.includes(`./${path}/index.html`));
+  }
+});
