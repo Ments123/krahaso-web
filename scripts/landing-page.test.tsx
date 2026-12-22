@@ -176,6 +176,7 @@ test('keeps verified utility destinations in the minimal footer', () => {
   assert.match(html, /https:\/\/api\.krahaso\.app\/privacy/);
   assert.match(html, /https:\/\/api\.krahaso\.app\/account-deletion/);
   assert.match(html, /mailto:privacy@krahaso\.app/);
+  assert.match(html, /<a href="\/reklamo\/">Reklamo<\/a>/);
   assert.match(html, /https:\/\/admin\.krahaso\.app/);
 });
 

@@ -245,6 +245,7 @@ test('keeps acquisition analytics, destinations, and utility links intact', asyn
   assert.match(footer, /https:\/\/api\.krahaso\.app\/privacy/);
   assert.match(footer, /https:\/\/api\.krahaso\.app\/account-deletion/);
   assert.match(footer, /mailto:privacy@krahaso\.app/);
+  assert.match(footer, /<a href="\/reklamo\/">Reklamo<\/a>/);
   assert.match(footer, /https:\/\/admin\.krahaso\.app/);
 });
 

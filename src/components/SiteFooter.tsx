@@ -23,6 +23,7 @@ export function SiteFooter() {
             Fshi llogarinë
           </a>
           <a href="mailto:privacy@krahaso.app">Kontakti</a>
+          <a href="/reklamo/">Reklamo</a>
           <a
             href="https://admin.krahaso.app"
             target="_blank"
