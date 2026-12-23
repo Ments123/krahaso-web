@@ -142,7 +142,7 @@ section[id] { scroll-margin-top: 24px; }
 .market-track::before {
   content: "";
   display: block;
-  width: calc(var(--market-volume) * 1% / 6);
+  width: calc(var(--market-volume) * 1% / 6.6);
   height: 100%;
   border-radius: inherit;
   background: #a8f4c5;
@@ -211,6 +211,20 @@ section[id] { scroll-margin-top: 24px; }
 .data-plan-items { display: grid; gap: 10px; max-width: 75ch; margin: 26px 0 0; padding: 0; list-style: none; color: var(--data-ink); }
 .data-plan-items li { position: relative; padding-left: 28px; }
 .data-plan-items li::before { content: ""; position: absolute; left: 3px; top: .42em; width: 12px; height: 7px; border: solid #08a64a; border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+.data-holds { max-width: 860px; margin-top: 32px; overflow-x: auto; }
+.data-holds table { width: 100%; border-collapse: collapse; font-size: .92rem; font-variant-numeric: tabular-nums; }
+.data-holds caption { padding-bottom: 10px; color: var(--data-ink); font-weight: 680; text-align: left; }
+.data-holds :is(th, td) { padding: 9px 10px; border-bottom: 1px solid #d5e4da; text-align: right; }
+.data-holds :is(th, td):first-child { padding-left: 0; text-align: left; }
+.data-holds thead th { font-size: .82rem; font-weight: 600; vertical-align: bottom; }
+.data-holds tbody th { color: var(--data-ink); font-weight: 600; }
+.data-section .data-holds p { max-width: 75ch; margin-top: 12px; font-size: .92rem; }
+@media (max-width: 480px) {
+  .data-holds table { font-size: .8rem; }
+  .data-holds caption { font-size: .92rem; }
+  .data-holds thead th { font-size: .7rem; }
+  .data-holds :is(th, td) { padding: 8px 4px; }
+}
 .data-section .data-plan-note { max-width: 75ch; margin-top: 20px; }
 .data-plan-note a { color: var(--data-green); font-weight: 700; text-underline-offset: 4px; }
 .data-detail { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: start; gap: clamp(18px, 5vw, 64px); }

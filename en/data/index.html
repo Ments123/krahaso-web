@@ -29,7 +29,7 @@
             "name": "Balkan supermarket price data and grocery price API",
             "description": "Commercial access to daily and historical supermarket price data across 11 Balkan and Southeast European markets, with a chart showing coverage by country.",
             "inLanguage": "en",
-            "dateModified": "2026-12-22",
+            "dateModified": "2026-12-23",
             "mainEntity": { "@id": "https://krahaso.app/en/data/#dataset" }
           },
           {
@@ -89,7 +89,7 @@
           <section class="data-sample" id="market-preview" aria-labelledby="sample-title">
             <div class="sample-heading">
               <h2 id="sample-title">All 11 markets</h2>
-              <p>Average daily price observations · 11–17 November 2026</p>
+              <p>Prices in one day's files · 22 December 2026</p>
             </div>
             <div class="market-picker" hidden>
               <label class="visually-hidden" for="market-highlight">Choose a market</label>
@@ -99,29 +99,29 @@
               <button type="button" class="market-view" aria-controls="market-chart" aria-pressed="false">Compare volumes</button>
             </div>
             <p class="market-selection" role="status"></p>
-            <ul class="market-chart" id="market-chart" aria-label="Average distinct daily price observations by market">
-              <li data-market="AL"><span>Albania</span><span class="market-track" style="--market-volume:47" aria-hidden="true"></span><data value="47000">47K</data></li>
-              <li data-market="BA"><span>Bosnia and Herzegovina</span><span class="market-track" style="--market-volume:69" aria-hidden="true"></span><data value="69000">69K</data></li>
-              <li data-market="BG"><span>Bulgaria</span><span class="market-track" style="--market-volume:49" aria-hidden="true"></span><data value="49000">49K</data></li>
-              <li data-market="HR"><span>Croatia</span><span class="market-track" style="--market-volume:546" aria-hidden="true"></span><data value="546000">546K</data></li>
-              <li data-market="GR"><span>Greece</span><span class="market-track" style="--market-volume:20" aria-hidden="true"></span><data value="20000">20K</data></li>
-              <li data-market="XK"><span>Kosovo</span><span class="market-track" style="--market-volume:30" aria-hidden="true"></span><data value="30000">30K</data></li>
-              <li data-market="ME"><span>Montenegro</span><span class="market-track" style="--market-volume:21" aria-hidden="true"></span><data value="21000">21K</data></li>
-              <li data-market="MK"><span>North Macedonia</span><span class="market-track" style="--market-volume:112" aria-hidden="true"></span><data value="112000">112K</data></li>
-              <li data-market="RO"><span>Romania</span><span class="market-track" style="--market-volume:40" aria-hidden="true"></span><data value="40000">40K</data></li>
-              <li data-market="RS"><span>Serbia</span><span class="market-track" style="--market-volume:277" aria-hidden="true"></span><data value="277000">277K</data></li>
-              <li data-market="SI"><span>Slovenia</span><span class="market-track" style="--market-volume:47" aria-hidden="true"></span><data value="47000">47K</data></li>
+            <ul class="market-chart" id="market-chart" aria-label="Prices in one day's file by market">
+              <li data-market="AL"><span>Albania</span><span class="market-track" style="--market-volume:83" aria-hidden="true"></span><data value="83000">83K</data></li>
+              <li data-market="BA"><span>Bosnia and Herzegovina</span><span class="market-track" style="--market-volume:12" aria-hidden="true"></span><data value="12000">12K</data></li>
+              <li data-market="BG"><span>Bulgaria</span><span class="market-track" style="--market-volume:37" aria-hidden="true"></span><data value="37000">37K</data></li>
+              <li data-market="HR"><span>Croatia</span><span class="market-track" style="--market-volume:659" aria-hidden="true"></span><data value="659000">659K</data></li>
+              <li data-market="GR"><span>Greece</span><span class="market-track" style="--market-volume:19" aria-hidden="true"></span><data value="19000">19K</data></li>
+              <li data-market="XK"><span>Kosovo</span><span class="market-track" style="--market-volume:26" aria-hidden="true"></span><data value="26000">26K</data></li>
+              <li data-market="ME"><span>Montenegro</span><span class="market-track" style="--market-volume:19" aria-hidden="true"></span><data value="19000">19K</data></li>
+              <li data-market="MK"><span>North Macedonia</span><span class="market-track" style="--market-volume:135" aria-hidden="true"></span><data value="135000">135K</data></li>
+              <li data-market="RO"><span>Romania</span><span class="market-track" style="--market-volume:92" aria-hidden="true"></span><data value="92000">92K</data></li>
+              <li data-market="RS"><span>Serbia</span><span class="market-track" style="--market-volume:364" aria-hidden="true"></span><data value="364000">364K</data></li>
+              <li data-market="SI"><span>Slovenia</span><span class="market-track" style="--market-volume:44" aria-hidden="true"></span><data value="44000">44K</data></li>
             </ul>
-            <p class="sample-source">Seven-day averages, rounded to the nearest thousand.</p>
+            <p class="sample-source">Rounded to the nearest thousand.</p>
           </section>
           <div class="data-scale">
             <dl class="data-metrics" aria-label="Krahaso Data in numbers" aria-describedby="data-scale-note">
-              <div data-reveal><dt>Price records processed per day</dt><dd>23.9M</dd></div>
-              <div data-reveal><dt>Distinct price observations per day</dt><dd>1.26M</dd></div>
+              <div data-reveal><dt>Prices in one day's files</dt><dd>1.49M</dd></div>
+              <div data-reveal><dt>Prices with a barcode</dt><dd>73%</dd></div>
               <div data-reveal><dt>Markets covered</dt><dd>11</dd></div>
-              <div data-reveal><dt>Active retailers</dt><dd>213</dd></div>
+              <div data-reveal><dt>Shop chains</dt><dd>252</dd></div>
             </dl>
-            <p id="data-scale-note">Measured 11–17 November 2026. Daily figures are seven-day averages. Processed records include repeat entries. Observations count each product once per retailer per day. Active retailers are counted per market.</p>
+            <p id="data-scale-note">Counted in the files of 22 December 2026. One price is one product at one shop chain on one day. Shop chains are counted per market.</p>
           </div>
         </div>
       </section>
@@ -148,6 +148,26 @@
           <li>The brand, pack size, category and barcode, wherever the shop gives them</li>
           <li>Food, soft drinks, household and hygiene products. No alcohol, tobacco or pork.</li>
         </ul>
+        <div class="data-holds" data-reveal>
+          <table>
+            <caption>What each country's file held on 22 December 2026</caption>
+            <thead><tr><th scope="col">Country</th><th scope="col">Prices</th><th scope="col">Shop chains</th><th scope="col">Barcode</th><th scope="col">Brand</th><th scope="col">Pack size</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Albania</th><td>82,521</td><td>54</td><td>42%</td><td>–</td><td>76%</td></tr>
+              <tr><th scope="row">Bosnia and Herzegovina</th><td>11,605</td><td>3</td><td>78%</td><td>79%</td><td>97%</td></tr>
+              <tr><th scope="row">Bulgaria</th><td>37,060</td><td>55</td><td>8%</td><td>–</td><td>83%</td></tr>
+              <tr><th scope="row">Croatia</th><td>658,612</td><td>25</td><td>89%</td><td>66%</td><td>70%</td></tr>
+              <tr><th scope="row">Greece</th><td>19,305</td><td>3</td><td>35%</td><td>95%</td><td>82%</td></tr>
+              <tr><th scope="row">Kosovo</th><td>26,112</td><td>11</td><td>68%</td><td>50%</td><td>88%</td></tr>
+              <tr><th scope="row">Montenegro</th><td>18,780</td><td>8</td><td>67%</td><td>–</td><td>92%</td></tr>
+              <tr><th scope="row">North Macedonia</th><td>135,129</td><td>27</td><td>4%</td><td>–</td><td>87%</td></tr>
+              <tr><th scope="row">Romania</th><td>92,346</td><td>10</td><td>21%</td><td>91%</td><td>85%</td></tr>
+              <tr><th scope="row">Serbia</th><td>363,737</td><td>49</td><td>95%</td><td>78%</td><td>84%</td></tr>
+              <tr><th scope="row">Slovenia</th><td>44,054</td><td>7</td><td>96%</td><td>99%</td><td>90%</td></tr>
+            </tbody>
+          </table>
+          <p>One price is one product at one shop chain on one day. The last three columns say how many of the prices carry it. Bosnia and Herzegovina has three online shops so far.</p>
+        </div>
         <p class="data-plan-note" data-reveal>Order by email. The invoice comes by email too, and the files start once the payment arrives. For prices from before your order, or something made for you: <a href="mailto:partneret@krahaso.app?subject=Krahaso%20Data%20licence%20quote&amp;body=Organisation%3A%0AMarkets%20and%20categories%3A%0ADate%20range%3A%0AHow%20you%20plan%20to%20use%20the%20data%3A">Request a licence quote</a></p>
       </section>
 

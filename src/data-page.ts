@@ -19,7 +19,7 @@ if (marketPicker && marketSelect && marketView && marketChart && marketSelection
     }
     const name = selected?.firstElementChild?.textContent;
     const volume = selected?.querySelector('data')?.textContent;
-    marketSelection.textContent = name && volume ? `${name} · ${volume} distinct daily observations` : '';
+    marketSelection.textContent = name && volume ? `${name} · ${volume} prices in one day's file` : '';
   };
   marketSelect.addEventListener('change', updateSelection);
   marketView.addEventListener('click', () => {

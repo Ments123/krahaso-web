@@ -300,9 +300,14 @@ test('describes licensed API access and shows a limited preview without linking 
   const marketCodes = [...html.matchAll(/<li data-market="([A-Z]{2})"/g)].map((match) => match[1]).sort();
   assert.deepEqual(marketCodes, ['AL', 'BA', 'BG', 'GR', 'HR', 'ME', 'MK', 'RO', 'RS', 'SI', 'XK']);
   assert.equal((html.match(/class="sample-line series-[a-z]+"/g) ?? []).length, 5);
-  assert.match(html, /Price records processed per day<\/dt><dd>23\.9M<\/dd>/);
-  assert.match(html, /Distinct price observations per day<\/dt><dd>1\.26M<\/dd>/);
-  assert.match(html, /Measured 11–17 November 2026/);
+  assert.match(html, /Prices in one day's files<\/dt><dd>1\.49M<\/dd>/);
+  assert.match(html, /Counted in the files of 22 December 2026/);
+  const holds = [...html.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([\d,]+)<\/td><td>(\d+)<\/td>/g)].map(([, name, prices, chains]) => [name, Number(prices.replaceAll(',', '')), Number(chains)]);
+  assert.equal(holds.length, 11);
+  assert.equal(holds.reduce((sum, [, prices]) => sum + prices, 0), 1489261);
+  assert.equal(holds.reduce((sum, [, , chains]) => sum + chains, 0), 252);
+  for (const [name, prices] of holds) assert.ok(html.includes(`<span>${name}</span>`) && html.includes(`>${Math.round(prices / 1000)}K</data>`), name);
+  assert.match(html, /Bosnia and Herzegovina has three online shops so far/);
   assert.doesNotMatch(html + discovery, /How Krahaso records prices|retailer price lists|online catalogues|promotional leaflets/i);
   assert.match(html, /Request a licence quote/);
   assert.match(html, /mailto:partneret@krahaso\.app\?subject=Krahaso%20Data%20API%20access/);
