@@ -15,7 +15,7 @@
 ## Grocery and household price data
 
 - [Krahaso Data](https://krahaso.app/en/data/) licenses daily and historical supermarket price data for brand monitoring, retail price benchmarking and market research across 11 Balkan and Southeast European markets.
-- On 22 December 2026 the daily files held 1.49 million prices from more than 180 shop chains. One price is one product at one shop on one day; a chain that sells in several countries is counted once. Croatia's shops list everything they sell, so its file also holds clothes, toys and tools. 73% of the prices carry a barcode.
+- On 23 December 2026 the daily files held 1.56 million prices from more than 180 shop chains. One price is one product at one shop on one day; a chain that sells in several countries is counted once. Croatia's shops list everything they sell, so its file also holds clothes, toys and tools. 74% of the prices carry a barcode.
 - [Market coverage preview](https://krahaso.app/en/data/#market-preview) shows how many prices each country's file held that day, rounded to the nearest thousand. Bosnia and Herzegovina has three online shops so far.
 - [Grocery basket preview](https://krahaso.app/en/data/#basket-index) shows selected weekly observations for Albania, Bosnia and Herzegovina, Kosovo, Montenegro and North Macedonia. Enquire about licensing daily history, product-level prices and API access.
 - [Institutional portal](https://stats.krahaso.app/login): portal prepared for the Kosovo Agency of Statistics, with partner sign-in.
