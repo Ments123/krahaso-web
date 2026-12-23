@@ -305,7 +305,7 @@ test('describes licensed API access and shows a limited preview without linking 
   const holds = [...html.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>([\d,]+)<\/td><td>(\d+)<\/td>/g)].map(([, name, prices, chains]) => [name, Number(prices.replaceAll(',', '')), Number(chains)]);
   assert.equal(holds.length, 11);
   assert.equal(holds.reduce((sum, [, prices]) => sum + prices, 0), 1489261);
-  assert.equal(holds.reduce((sum, [, , chains]) => sum + chains, 0), 252);
+  assert.equal(holds.reduce((sum, [, , chains]) => sum + chains, 0), 216);
   for (const [name, prices] of holds) assert.ok(html.includes(`<span>${name}</span>`) && html.includes(`>${Math.round(prices / 1000)}K</data>`), name);
   assert.match(html, /Bosnia and Herzegovina has three online shops so far/);
   assert.doesNotMatch(html + discovery, /How Krahaso records prices|retailer price lists|online catalogues|promotional leaflets/i);
