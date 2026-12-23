@@ -1,4 +1,12 @@
+import { trackPageStep, trackPageView } from './lib/analytics';
 import { afterInitialPaint } from './motion/afterInitialPaint';
+
+// The pages that sell (data, ads) are not part of the app bundle (main.tsx), so they
+// counted nobody: the same visit counter as the home page, and a tap on an order email.
+trackPageView();
+document.addEventListener('click', event => {
+  if (event.target instanceof Element && event.target.closest('a[href^="mailto:"]')) trackPageStep('mail');
+});
 
 const marketPicker = document.querySelector<HTMLElement>('.market-picker');
 const marketSelect = marketPicker?.querySelector('select');

@@ -227,6 +227,15 @@ test('uses genuine product proof and avoids fabricated comparison claims', async
   assert.equal(await exists('src/motion/gsap.ts'), true);
 });
 
+test('counts the visits and the order-email taps of the pages that sell', async () => {
+  const script = await read('src/data-page.ts');
+  assert.match(script, /^trackPageView\(\);$/m);
+  assert.match(script, /mailto:.*trackPageStep\('mail'\)/);
+  for (const page of ['reklamo/index.html', 'en/ads/index.html', 'en/data/index.html']) {
+    assert.match(await read(page), /<script type="module" src="\/src\/data-page\.ts"><\/script>/);
+  }
+});
+
 test('keeps acquisition analytics, destinations, and utility links intact', async () => {
   const [cta, analytics, footer] = await Promise.all([
     read('src/components/AppAcquisitionCta.tsx'),

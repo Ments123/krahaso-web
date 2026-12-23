@@ -197,6 +197,13 @@ export function trackPageView() {
   collect('PAGE_VIEWED');
 }
 
+// A step taken on a page (the ad and data pages: a tap on an order email). Kept under
+// PAGE_VIEWED because the server accepts no other name for it: a VISIT is a row
+// without a step, so count those.
+export function trackPageStep(step: string) {
+  collect('PAGE_VIEWED', { step });
+}
+
 export function preserveUtm(href: string) {
   if (typeof window === 'undefined') return href;
 
