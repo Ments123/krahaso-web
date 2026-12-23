@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#071c15">
     <title>Balkan Supermarket Price Data &amp; Grocery Price API | Krahaso</title>
-    <meta name="description" content="License daily and historical supermarket price data across 11 Balkan and Southeast European markets. Benchmark retailers and request commercial API access.">
+    <meta name="description" content="Daily supermarket prices from Serbia, Croatia, Romania, Bulgaria, Greece, Albania, Kosovo and four more countries. One file a day each, from €150 a month.">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://krahaso.app/en/data/">
     <link rel="icon" type="image/png" href="/favicon.png">
@@ -14,7 +14,7 @@
     <meta property="og:site_name" content="Krahaso">
     <meta property="og:locale" content="en_GB">
     <meta property="og:title" content="Balkan Supermarket Price Data &amp; Grocery Price API | Krahaso">
-    <meta property="og:description" content="Retail price intelligence across 11 markets. Compare grocery prices, track promotions and license daily and historical data through the Krahaso API.">
+    <meta property="og:description" content="Daily supermarket prices from Serbia, Croatia, Romania, Bulgaria, Greece, Albania, Kosovo and four more countries. One file a day each, from €150 a month.">
     <meta property="og:url" content="https://krahaso.app/en/data/">
     <meta property="og:image" content="https://krahaso.app/krahaso-social.webp?v=2">
     <meta name="twitter:card" content="summary_large_image">
@@ -36,12 +36,14 @@
             "@type": "Dataset",
             "@id": "https://krahaso.app/en/data/#dataset",
             "name": "Krahaso Balkan Supermarket Price Data",
-            "description": "Licensed daily and historical grocery and household price observations across 11 Balkan and Southeast European markets for retail price benchmarking, promotion tracking and market analysis.",
+            "description": "Daily supermarket prices from Kosovo, Albania, North Macedonia, Montenegro, Bosnia and Herzegovina, Serbia, Croatia, Slovenia, Romania, Bulgaria and Greece. Food, soft drinks, household and hygiene products: the shop, the product, the regular price, the offer price and the date, with the brand, pack size, category and barcode wherever the shop gives them. One CSV file a day for each country, licensed for retail price benchmarking, promotion tracking and market analysis.",
             "url": "https://krahaso.app/en/data/",
             "creator": { "@type": "Organization", "@id": "https://krahaso.app/#organization", "name": "Krahaso", "url": "https://krahaso.app/" },
-            "spatialCoverage": { "@type": "Place", "name": "Balkans" },
-            "keywords": ["Balkan supermarket price data", "grocery price data API", "historical grocery prices", "retail price benchmarking"],
-            "variableMeasured": ["Observed retail price", "Observation date", "Market", "Retailer"],
+            "spatialCoverage": [{ "@type": "Country", "name": "Kosovo" }, { "@type": "Country", "name": "Albania" }, { "@type": "Country", "name": "North Macedonia" }, { "@type": "Country", "name": "Montenegro" }, { "@type": "Country", "name": "Bosnia and Herzegovina" }, { "@type": "Country", "name": "Serbia" }, { "@type": "Country", "name": "Croatia" }, { "@type": "Country", "name": "Slovenia" }, { "@type": "Country", "name": "Romania" }, { "@type": "Country", "name": "Bulgaria" }, { "@type": "Country", "name": "Greece" }],
+            "temporalCoverage": "2026-11-04/..",
+            "encodingFormat": "text/csv",
+            "keywords": ["Balkan supermarket price data", "grocery price data API", "historical grocery prices", "retail price benchmarking", "Serbia supermarket prices", "Croatia supermarket prices", "Albania supermarket prices", "Kosovo grocery prices", "daily price files CSV"],
+            "variableMeasured": ["Regular price", "Offer price", "Barcode", "Brand", "Pack size", "Category", "Shop", "Date"],
             "isAccessibleForFree": false,
             "offers": [
               { "@type": "Offer", "name": "One country", "url": "https://krahaso.app/en/data/#prices", "price": "150", "priceCurrency": "EUR", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "150", "priceCurrency": "EUR", "unitText": "month" } },

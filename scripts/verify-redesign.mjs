@@ -325,7 +325,8 @@ test('describes licensed API access and shows a limited preview without linking 
   assert.match(html, /<strong>€500<\/strong> a month/);
   assert.equal((html.match(/mailto:partneret@krahaso\.app\?subject=Order%3A/g) ?? []).length, 2);
   assert.match(discovery, /150 EUR a month for one country, 500 EUR a month for all 11/);
-  assert.equal(licensedData.spatialCoverage.name, 'Balkans');
+  assert.deepEqual(licensedData.spatialCoverage.map((place) => place.name).sort(), holds.map(([name]) => name).sort());
+  for (const [name] of holds) assert.ok(licensedData.description.includes(name), name);
   assert.equal(licensedData.distribution, undefined);
   assert.doesNotMatch(html + discovery + dataScript, /stats\.krahaso\.app\/(?:pub\/|balkan\b)|basket-index\.(?:csv|json)|\bfetch\s*\(/);
 });
