@@ -65,6 +65,9 @@ section[id] { scroll-margin-top: 24px; }
 .data-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .data-button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; width: fit-content; min-height: 48px; padding: 12px 18px; background: #c5f7d4; color: #082917; border: 1px solid transparent; border-radius: 100px; font-size: .92rem; font-weight: 700; text-align: center; text-decoration: none; }
 .data-button:hover { background: #e0fae8; }
+.data-mail-note { display: block; flex-basis: 100%; margin-top: 4px; font-size: .95rem; }
+.data-mail-note strong { white-space: nowrap; user-select: all; }
+.data-contact .data-mail-note { margin-top: 12px; color: #e0f1e7; }
 .data-button-ghost { border-color: #79ab8e; background: transparent; color: #fff; }
 .data-button-ghost:hover { background: #145436; }
 

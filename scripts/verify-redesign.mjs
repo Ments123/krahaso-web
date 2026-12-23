@@ -230,7 +230,9 @@ test('uses genuine product proof and avoids fabricated comparison claims', async
 test('counts the visits and the order-email taps of the pages that sell', async () => {
   const script = await read('src/data-page.ts');
   assert.match(script, /^trackPageView\(\);$/m);
-  assert.match(script, /mailto:.*trackPageStep\('mail'\)/);
+  assert.match(script, /mailto:[\s\S]{0,120}trackPageStep\('mail'\)/);
+  // An email link does nothing inside some apps' own browsers: the tap writes the address too.
+  assert.match(script, /mailNote\.replaceChildren\([\s\S]{0,260}append\(mailNote\)/);
   for (const page of ['reklamo/index.html', 'en/ads/index.html', 'en/data/index.html']) {
     assert.match(await read(page), /<script type="module" src="\/src\/data-page\.ts"><\/script>/);
   }
